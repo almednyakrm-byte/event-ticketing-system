@@ -1,0 +1,54 @@
+{
+  "project_name": "نظام إدارة eventos و حجز تذاكر (فرق، فناني، عروض)",
+  "project_type": "event_management_system",
+  "color_palette": "orange-500 and gray-200",
+  "modules": [
+    "Events",
+    "Artists",
+    "Tickets",
+    "Venues"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_events",
+    "event_details",
+    "artist_profile",
+    "ticket_booking",
+    "venue_info"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "list_events",
+      "event_details",
+      "artist_profile",
+      "venue_info"
+    ],
+    "user": [
+      "index",
+      "list_events",
+      "event_details",
+      "artist_profile",
+      "venue_info",
+      "ticket_booking",
+      "login",
+      "register"
+    ],
+    "admin": [
+      "index",
+      "list_events",
+      "event_details",
+      "artist_profile",
+      "venue_info",
+      "ticket_booking",
+      "login",
+      "register",
+      "add_event",
+      "add_artist",
+      "add_venue",
+      "manage_tickets"
+    ]
+  }
+}
